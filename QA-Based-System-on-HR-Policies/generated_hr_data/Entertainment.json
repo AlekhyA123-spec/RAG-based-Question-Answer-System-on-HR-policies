@@ -1,0 +1,149 @@
+{
+  "sector": "Entertainment",
+  "generated_hr_data": {
+    "company_overview": {
+      "name": "Starlight Entertainment",
+      "size": "500-1000 employees",
+      "location": "Los Angeles, CA"
+    },
+    "lead_hr_contact": {
+      "name": "Jane Doe",
+      "designation": "VP of Human Resources",
+      "role": "Oversees all HR functions, including talent acquisition, employee relations, and compensation."
+    },
+    "recruitment_strategy": {
+      "channels": [
+        "LinkedIn",
+        "Indeed",
+        "Industry-specific job boards (e.g., EntertainmentCareers.com)",
+        "University partnerships",
+        "Employee referrals"
+      ],
+      "diversity_hiring": "Actively seek out diverse candidates through partnerships with organizations promoting diversity in entertainment and blind resume reviews.",
+      "tools_used": [
+        "Applicant Tracking System (ATS) - Greenhouse",
+        "LinkedIn Recruiter",
+        "Skill assessment platforms (e.g., Pymetrics)"
+      ]
+    },
+    "onboarding_and_training": {
+      "duration": "3 months",
+      "platforms": [
+        "LMS (Learning Management System) - TalentLMS",
+        "Internal Wiki",
+        "Shadowing Programs"
+      ],
+      "mentorship_program": "New hires are paired with experienced employees for guidance and support during their first six months."
+    },
+    "performance_management": {
+      "appraisal_frequency": "Annually, with mid-year check-ins",
+      "criteria": [
+        "Achievement of individual and team goals",
+        "Contribution to company culture",
+        "Adherence to company values",
+        "Skill development",
+        "Client satisfaction (where applicable)"
+      ],
+      "feedback_loops": "360-degree feedback, regular one-on-one meetings with managers, and anonymous employee surveys."
+    },
+    "remote_flexible_work_policy": {
+      "eligibility": "Based on role and performance. Roles requiring on-site presence (e.g., set designers, studio technicians) are generally not eligible. Eligibility reviewed annually.",
+      "expectations": "Maintain consistent communication, meet deadlines, attend virtual meetings, and maintain a professional workspace.",
+      "tools_used": [
+        "Slack",
+        "Zoom",
+        "Microsoft Teams",
+        "Asana"
+      ]
+    },
+    "employee_wellness_and_mental_health": {
+      "initiatives": [
+        "Employee Assistance Program (EAP) with confidential counseling services",
+        "Wellness workshops (e.g., stress management, mindfulness)",
+        "On-site gym and fitness classes",
+        "Standing desks and ergonomic assessments"
+      ],
+      "leave_policies": "Generous paid time off (PTO) policy, including vacation, sick leave, and personal days. Mental health days are encouraged.",
+      "burnout_prevention": "Encourage employees to take breaks, promote work-life balance, offer flexible work arrangements, and provide training on time management and prioritization."
+    },
+    "dei": {
+      "goals": [
+        "Increase representation of underrepresented groups in all departments and at all levels",
+        "Foster an inclusive and equitable work environment",
+        "Promote cultural awareness and sensitivity"
+      ],
+      "programs": [
+        "Diversity and inclusion training for all employees",
+        "Employee resource groups (ERGs) for different identity groups",
+        "Mentorship programs for underrepresented employees",
+        "Partnerships with organizations promoting diversity in entertainment"
+      ],
+      "cultural_sensitivity": "Mandatory cultural sensitivity training for all employees, covering topics such as unconscious bias, microaggressions, and inclusive language."
+    },
+    "learning_and_development": {
+      "career_growth": "Promote from within whenever possible. Provide opportunities for employees to take on new challenges and develop new skills.",
+      "upskilling": [
+        "Online courses (e.g., LinkedIn Learning, Coursera)",
+        "Workshops and seminars",
+        "Conference attendance",
+        "Cross-training opportunities"
+      ],
+      "certifications": [
+        "Project Management Professional (PMP)",
+        "Certified Digital Marketing Professional (CDMP)",
+        "Various software certifications (e.g., Adobe Creative Suite)"
+      ]
+    },
+    "technology_in_hr": {
+      "hris_tools": [
+        "Workday",
+        "BambooHR"
+      ],
+      "analytics_platforms": [
+        "Tableau",
+        "Google Analytics"
+      ]
+    },
+    "employee_engagement_programs": {
+      "events": [
+        "Company-wide social events (e.g., holiday parties, summer picnics)",
+        "Team-building activities (e.g., escape rooms, volunteering)",
+        "Industry events and conferences"
+      ],
+      "recognition_methods": [
+        "Employee of the Month awards",
+        "Spot bonuses",
+        "Public acknowledgment in company newsletters and meetings",
+        "Years of service awards"
+      ],
+      "surveys": "Annual employee engagement survey, pulse surveys throughout the year."
+    },
+    "legal_compliance_and_ethics": {
+      "labor_laws": [
+        "California Labor Code",
+        "Fair Labor Standards Act (FLSA)",
+        "Equal Employment Opportunity (EEO) laws"
+      ],
+      "anti_harassment_policy": "Zero-tolerance policy for harassment of any kind. Clear reporting procedures and thorough investigations.",
+      "grievance_redressal": "Formal grievance procedure with multiple channels for reporting concerns. Confidentiality and impartiality are guaranteed."
+    },
+    "compensation_and_benefits": {
+      "pay_bands": "Competitive pay bands based on job title, experience, and performance. Regularly reviewed and adjusted to reflect market rates.",
+      "bonus_structure": "Performance-based bonuses tied to individual and company performance. Profit-sharing plan for eligible employees.",
+      "perks": [
+        "Health insurance (medical, dental, vision)",
+        "Paid time off",
+        "401(k) with company match",
+        "Employee stock options",
+        "Entertainment discounts (e.g., movie tickets, theme park passes)",
+        "Free snacks and drinks in the office"
+      ]
+    },
+    "metrics_and_kpis": {
+      "attrition_rate": "Target attrition rate of 10% or lower.",
+      "offer_acceptance_rate": "Target offer acceptance rate of 90% or higher.",
+      "engagement_score": "Target employee engagement score of 4.0 out of 5.0 based on annual survey."
+    },
+    "sector_specific_challenges_and_solutions": "The entertainment sector faces unique challenges such as project-based work, long hours, and intense competition. Solutions include prioritizing work-life balance, offering competitive compensation and benefits, providing opportunities for professional development, and fostering a supportive and inclusive work environment. Addressing union relationships proactively is also crucial."
+  }
+}
